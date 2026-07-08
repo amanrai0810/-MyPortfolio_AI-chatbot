@@ -44,7 +44,7 @@ const About = () => {
 
 
             <ButtonLink
-              url= 'https://drive.google.com/file/d/1jygvYUU3pPFfEYfbCSLH_ZHn25M7OwG9/view'
+              url= 'https://drive.google.com/file/d/1yHtVtYdKf55Gx-XiEBaM-cqSbgqS7ztA/view?usp=drive_link'
               text='View Resume →'
               padding={`p-3`}
             />
